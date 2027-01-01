@@ -4,7 +4,7 @@
 
 Темний Авалон через шістсот років після Артура. Рольова гра від першої особи, де легенда давно зогнила.
 
-## [Завантажити 1.2](https://github.com/enot-tereveni/tainted-grail-the-fall-of-avalon-ua/releases/latest/download/UA_tainted_grail_the_fall_of_avalon.zip) (26 МБ)
+## [Завантажити 1.3](https://github.com/enot-tereveni/tainted-grail-the-fall-of-avalon-ua/releases/latest/download/UA_tainted_grail_the_fall_of_avalon.zip) (26 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/tainted-grail-the-fall-of-avalon.html).
 
