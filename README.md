@@ -1,8 +1,10 @@
 # Українізатор Tainted Grail: The Fall of Avalon
 
+![Tainted Grail: The Fall of Avalon](https://necro-raccoon.github.io/img/tainted-grail-the-fall-of-avalon-wide.jpg)
+
 Темний Авалон через шістсот років після Артура. Рольова гра від першої особи, де легенда давно зогнила.
 
-## [Завантажити 1.0](https://github.com/Necro-raccoon/necro-raccoon.github.io/releases/download/tainted-grail-the-fall-of-avalon-1.0/UA_tainted_grail_the_fall_of_avalon_1.0.zip) (26 МБ)
+## [Завантажити 1.0](https://github.com/enot-tereveni/tainted-grail-the-fall-of-avalon-ua/releases/latest/download/UA_tainted_grail_the_fall_of_avalon.zip) (26 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/tainted-grail-the-fall-of-avalon.html).
 
