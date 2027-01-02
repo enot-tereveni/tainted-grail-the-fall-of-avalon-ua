@@ -4,7 +4,7 @@
 
 Темний Авалон через шістсот років після Артура. Рольова гра від першої особи, де легенда давно зогнила.
 
-## [Завантажити 1.3](https://github.com/enot-tereveni/tainted-grail-the-fall-of-avalon-ua/releases/latest/download/UA_tainted_grail_the_fall_of_avalon.zip) (26 МБ)
+## [Завантажити 1.4](https://github.com/enot-tereveni/tainted-grail-the-fall-of-avalon-ua/releases/latest/download/UA_tainted_grail_the_fall_of_avalon.zip) (26 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/tainted-grail-the-fall-of-avalon.html).
 
@@ -20,7 +20,7 @@
 2. Запустіть `Install_UA.bat`. Гру в стандартній теці Steam він знайде сам, інакше попросить показати, де вона лежить.
 3. Українська стоїть на місці англійської, озвучення лишається англійським.
 
-Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву.
+Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву. Цей встановлювач пробний: на Linux цієї гри ще ніхто не перевіряв. Якщо щось не так, напишіть нам.
 
 Прибрати переклад: `Uninstall_UA.bat`, на Linux — `Uninstall_UA_Linux.sh`.
 
